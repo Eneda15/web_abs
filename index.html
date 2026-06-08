@@ -1,0 +1,800 @@
+﻿<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c2754" />
+    <meta
+      name="description"
+      content="Advanced Business Solutions (ABS) — Albania's leading ICT system integrator. Data centers, cybersecurity, AI, infrastructure, and software for enterprise and government."
+    />
+    <title>Advanced Business Solutions — Enterprise ICT, Data Centers, Cybersecurity &amp; AI</title>
+
+    <link rel="icon" type="image/png" href="abslogo.png" />
+    <link rel="shortcut icon" href="abslogo.png" />
+    <link rel="apple-touch-icon" href="abslogo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+<!-- ================= HEADER ================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="logo" aria-label="ABS — Home">
+          <img src="abslogo.png" width="68" height="68" alt="" aria-hidden="true" />
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#top" class="nav-link" data-i18n="navHome">Kryefaqja</a>
+
+          <div class="nav-item has-mega">
+            <button class="nav-link nav-trigger" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="navServices">Shërbime</span>
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav-mega" role="menu">
+              <div class="nav-mega-grid">
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaDataCenter">Qendër të Dhënash</div>
+                  <a href="#produkte/data-center/sisteme-elektrike" data-i18n="megaElectrical">Sisteme Elektrike</a>
+                  <a href="#produkte/data-center/sisteme-kondicionimi" data-i18n="megaAirCond">Sisteme Kondicionimi</a>
+                  <a href="#produkte/data-center/bms">BMS</a>
+                  <a href="#produkte/data-center/dcim">DCIM</a>
+                  <a href="#produkte/data-center/dysheme-teknologjike" data-i18n="megaRaisedFloor">Dysheme Teknike</a>
+                </div>
+
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaICT">Sisteme ICT</div>
+                  <a href="#produkte/ict/server">Server</a>
+                  <a href="#produkte/ict/storage">Storage</a>
+
+                  <div class="nav-mega-h nav-mega-h-spaced" data-i18n="megaNetSec">Rrjet &amp; Siguri</div>
+                  <a href="#produkte/rrjeti/router-switch" data-i18n="megaRouter">Router &amp; Switch</a>
+                  <a href="#produkte/rrjeti/firewall">Firewall</a>
+                  <a href="#produkte/rrjeti/load-balancer">Load Balancer</a>
+                  <a href="#produkte/rrjeti/siem">SIEM</a>
+                </div>
+
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaSecSystems">Sisteme Sigurie</div>
+                  <div class="nav-mega-sub">
+                    <div class="nav-mega-sub-h" data-i18n="megaCCTV">CCTV</div>
+                    <a href="#produkte/sigurie/cctv/vms" data-i18n="megaVMS">Sisteme Menaxhimi Video</a>
+                    <a href="#produkte/sigurie/cctv/network-cameras" data-i18n="megaNetCameras">Kamera Rrjeti</a>
+                    <a href="#produkte/sigurie/cctv/thermal">Thermal</a>
+                    <a href="#produkte/sigurie/cctv/body-worn" data-i18n="megaBodyWorn">Body Worn</a>
+                    <a href="#produkte/sigurie/cctv/in-vehicle" data-i18n="megaInVehicle">In Vehicle</a>
+                    <a href="#produkte/sigurie/cctv/explosion-protected" data-i18n="megaExplosion">Antideflagrante</a>
+                  </div>
+                  <div class="nav-mega-sub">
+                    <div class="nav-mega-sub-h" data-i18n="megaAccessCtrl">Kontrolli Aksesit</div>
+                    <a href="#produkte/sigurie/access/card-pin" data-i18n="megaCardPin">Kartë &amp; PIN</a>
+                    <a href="#produkte/sigurie/access/biometric">Biometric</a>
+                  </div>
+                </div>
+
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaSecSystems">Sisteme Sigurie</div>
+                  <div class="nav-mega-sub">
+                    <div class="nav-mega-sub-h" data-i18n="megaRadar">Radar</div>
+                    <a href="#produkte/sigurie/radar/area-protection" data-i18n="megaAreaProt">Mbrojtje Zone</a>
+                    <a href="#produkte/sigurie/radar/traffic-monitoring" data-i18n="megaTrafficMon">Monitorim Trafiku</a>
+                  </div>
+                  <a href="#produkte/sigurie/perimeter-control" data-i18n="megaPerimeter">Kontroll Perimetri</a>
+                  <a href="#produkte/sigurie/alarm" data-i18n="megaAlarm">Alarm</a>
+                  <a href="#produkte/sigurie/zjarr" data-i18n="megaFire">Zjarr</a>
+                </div>
+
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaSmartCity">Qytet Inteligjent</div>
+                  <a href="#produkte/smart-city/traffic-management" data-i18n="megaTrafficMgmt">Menaxhim Trafiku</a>
+                  <a href="#produkte/smart-city/smart-lighting" data-i18n="megaSmartLight">Ndriçim Inteligjent</a>
+                  <a href="#produkte/smart-city/public-safety" data-i18n="megaPublicSafety">Siguri Publike</a>
+                  <a href="#produkte/smart-city/waste-management" data-i18n="megaWasteMgmt">Menaxhim Mbeturinash</a>
+                  <a href="#produkte/smart-city/smart-parking" data-i18n="megaSmartParking">Parkim Inteligjent</a>
+
+                  <div class="nav-mega-h nav-mega-h-spaced" data-i18n="megaNetInfra">Infrastrukturë Rrjeti</div>
+                  <a href="#produkte/infrastruktura/bakri" data-i18n="megaCopper">Bakër</a>
+                  <a href="#produkte/infrastruktura/fiber" data-i18n="megaFiber">Fibër</a>
+                </div>
+
+                <div class="nav-mega-col">
+                  <div class="nav-mega-h" data-i18n="megaEndpoint">Pajisje Fundore</div>
+                  <a href="#produkte/pajisje/workstation">Workstation</a>
+                  <a href="#produkte/pajisje/laptop">Laptop</a>
+                  <a href="#produkte/pajisje/printer">Printer</a>
+                  <a href="#produkte/pajisje/skaner">Scanner</a>
+
+                  <div class="nav-mega-h nav-mega-h-spaced" data-i18n="megaMonitoring">Platforma Monitorimi</div>
+                  <a href="#produkte/monitorimi/dynatrace">Dynatrace</a>
+
+                  <div class="nav-mega-h nav-mega-h-spaced" data-i18n="megaOther">Tjetër</div>
+                  <a href="#produkte/home-automation" data-i18n="megaHomeAuto">Automatizim Shtëpiak</a>
+                  <a href="#produkte/software-development" data-i18n="megaSoftwareDev">Zhvillim Softueri</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#partners" class="nav-link" data-i18n="navPartners">Partnerët</a>
+          <a href="#projects" class="nav-link" data-i18n="navProjects">Projektet</a>
+
+          <div class="nav-item has-dropdown">
+            <button class="nav-link nav-trigger" aria-haspopup="true" aria-expanded="false">
+              <span data-i18n="navAbout">Rreth Nesh</span>
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nav-dropdown" role="menu">
+              <a href="#trust" data-i18n="navMission">Misioni</a>
+              <a href="#trust" data-i18n="navVision">Vizioni</a>
+            </div>
+          </div>
+
+          <a href="#contact" class="nav-link" data-i18n="navContact">Kontakt</a>
+        </nav>
+
+        <div class="header-cta">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-btn active" data-lang="sq">SQ</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-sm">
+            <span data-i18n="navCta">Fillo një projekt</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="menu-open" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <svg class="menu-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+        <div class="container">
+          <a href="#top" class="m-link" data-i18n="navHome">Kryefaqja</a>
+
+          <div class="m-group">
+            <button class="m-trigger" aria-expanded="false">
+              <span data-i18n="navServices">Shërbime</span>
+              <svg class="m-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="m-panel">
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaDataCenter">Qendër të Dhënash</div>
+                <a href="#produkte/data-center/sisteme-elektrike" data-i18n="megaElectrical">Sisteme Elektrike</a>
+                <a href="#produkte/data-center/sisteme-kondicionimi" data-i18n="megaAirCond">Sisteme Kondicionimi</a>
+                <a href="#produkte/data-center/bms">BMS</a>
+                <a href="#produkte/data-center/dcim">DCIM</a>
+                <a href="#produkte/data-center/dysheme-teknologjike" data-i18n="megaRaisedFloor">Dysheme Teknike</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaICT">Sisteme ICT</div>
+                <a href="#produkte/ict/server">Server</a>
+                <a href="#produkte/ict/storage">Storage</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="mobileSecCCTV">Sisteme Sigurie · CCTV</div>
+                <a href="#produkte/sigurie/cctv/vms" data-i18n="megaVMS">Sisteme Menaxhimi Video</a>
+                <a href="#produkte/sigurie/cctv/network-cameras" data-i18n="megaNetCameras">Kamera Rrjeti</a>
+                <a href="#produkte/sigurie/cctv/thermal">Thermal</a>
+                <a href="#produkte/sigurie/cctv/body-worn" data-i18n="megaBodyWorn">Body Worn</a>
+                <a href="#produkte/sigurie/cctv/in-vehicle" data-i18n="megaInVehicle">In Vehicle</a>
+                <a href="#produkte/sigurie/cctv/explosion-protected" data-i18n="megaExplosion">Antideflagrante</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="mobileSecAccess">Sisteme Sigurie · Kontrolli Aksesit</div>
+                <a href="#produkte/sigurie/access/card-pin" data-i18n="megaCardPin">Kartë &amp; PIN</a>
+                <a href="#produkte/sigurie/access/biometric">Biometric</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="mobileSecRadar">Sisteme Sigurie · Radar</div>
+                <a href="#produkte/sigurie/radar/area-protection" data-i18n="megaAreaProt">Mbrojtje Zone</a>
+                <a href="#produkte/sigurie/radar/traffic-monitoring" data-i18n="megaTrafficMon">Monitorim Trafiku</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="mobileSecOther">Sisteme Sigurie · Tjetër</div>
+                <a href="#produkte/sigurie/perimeter-control" data-i18n="megaPerimeter">Kontroll Perimetri</a>
+                <a href="#produkte/sigurie/alarm" data-i18n="megaAlarm">Alarm</a>
+                <a href="#produkte/sigurie/zjarr" data-i18n="megaFire">Zjarr</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaSmartCity">Qytet Inteligjent</div>
+                <a href="#produkte/smart-city/traffic-management" data-i18n="megaTrafficMgmt">Menaxhim Trafiku</a>
+                <a href="#produkte/smart-city/smart-lighting" data-i18n="megaSmartLight">Ndriçim Inteligjent</a>
+                <a href="#produkte/smart-city/public-safety" data-i18n="megaPublicSafety">Siguri Publike</a>
+                <a href="#produkte/smart-city/waste-management" data-i18n="megaWasteMgmt">Menaxhim Mbeturinash</a>
+                <a href="#produkte/smart-city/smart-parking" data-i18n="megaSmartParking">Parkim Inteligjent</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaNetSec">Rrjet &amp; Siguri</div>
+                <a href="#produkte/rrjeti/router-switch" data-i18n="megaRouter">Router &amp; Switch</a>
+                <a href="#produkte/rrjeti/firewall">Firewall</a>
+                <a href="#produkte/rrjeti/load-balancer">Load Balancer</a>
+                <a href="#produkte/rrjeti/siem">SIEM</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaNetInfra">Infrastrukturë Rrjeti</div>
+                <a href="#produkte/infrastruktura/bakri" data-i18n="megaCopper">Bakër</a>
+                <a href="#produkte/infrastruktura/fiber" data-i18n="megaFiber">Fibër</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaMonitoring">Platforma Monitorimi</div>
+                <a href="#produkte/monitorimi/dynatrace">Dynatrace</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaEndpoint">Pajisje Fundore</div>
+                <a href="#produkte/pajisje/workstation">Workstation</a>
+                <a href="#produkte/pajisje/laptop">Laptop</a>
+                <a href="#produkte/pajisje/printer">Printer</a>
+                <a href="#produkte/pajisje/skaner">Scanner</a>
+              </div>
+              <div class="m-sub">
+                <div class="m-sub-h" data-i18n="megaOther">Tjetër</div>
+                <a href="#produkte/home-automation" data-i18n="megaHomeAuto">Automatizim Shtëpiak</a>
+                <a href="#produkte/software-development" data-i18n="megaSoftwareDev">Zhvillim Softueri</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#partners" class="m-link" data-i18n="navPartners">Partnerët</a>
+          <a href="#projects" class="m-link" data-i18n="navProjects">Projektet</a>
+
+          <div class="m-group">
+            <button class="m-trigger" aria-expanded="false">
+              <span data-i18n="navAbout">Rreth Nesh</span>
+              <svg class="m-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="m-panel">
+              <a href="#trust" data-i18n="navMission">Misioni</a>
+              <a href="#trust" data-i18n="navVision">Vizioni</a>
+            </div>
+          </div>
+
+          <a href="#contact" class="m-link" data-i18n="navContact">Kontakt</a>
+
+          <div class="mobile-cta">
+            <div class="lang-switch lang-switch-mobile" role="group" aria-label="Language">
+              <button class="lang-btn active" data-lang="sq">SQ</button>
+              <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-block" data-i18n="navCta">Fillo një projekt</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ================= HERO ================= -->
+      <section id="top" class="hero" aria-label="Introduction">
+        <!-- Layered animated background -->
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-mesh"></div>
+          <div class="hero-orb-wrap hero-orb-pos-1"><div class="hero-orb hero-orb-1"></div></div>
+          <div class="hero-orb-wrap hero-orb-pos-2"><div class="hero-orb hero-orb-2"></div></div>
+          <div class="hero-orb-wrap hero-orb-pos-3"><div class="hero-orb hero-orb-3"></div></div>
+
+          <div class="hero-grid"></div>
+          <div class="hero-grid-scan"></div>
+
+          <svg class="hero-lines" viewBox="0 0 1440 800" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="hero-line-grad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%"   stop-color="#2c5599" stop-opacity="0"/>
+                <stop offset="50%"  stop-color="#2c5599" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#2c5599" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path class="hero-line hero-line-1" d="M-50,220 Q360,150 720,220 T1500,180" stroke="url(#hero-line-grad)" fill="none" stroke-width="1"/>
+            <path class="hero-line hero-line-2" d="M-50,420 Q360,480 720,400 T1500,450" stroke="url(#hero-line-grad)" fill="none" stroke-width="1"/>
+            <path class="hero-line hero-line-3" d="M-50,620 Q360,560 720,620 T1500,580" stroke="url(#hero-line-grad)" fill="none" stroke-width="1"/>
+          </svg>
+
+          <canvas class="hero-particles" id="hero-particles"></canvas>
+
+          <div class="hero-float hero-float-1" data-parallax="0.6">
+            <svg viewBox="0 0 60 60" aria-hidden="true"><rect x="6" y="6" width="48" height="48" rx="10" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <div class="hero-float hero-float-2" data-parallax="0.9">
+            <svg viewBox="0 0 60 60" aria-hidden="true"><polygon points="30,4 54,18 54,42 30,56 6,42 6,18" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <div class="hero-float hero-float-3" data-parallax="0.45">
+            <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="24" stroke="currentColor" stroke-width="1" fill="none"/><circle cx="30" cy="30" r="14" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <div class="hero-float hero-float-4" data-parallax="0.7">
+            <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 30 L30 8 L52 30 L30 52 Z" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-text">
+            <div class="hero-badge reveal">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              <span data-i18n="heroBadge">400+ projekte të dorëzuara · Certifikuar ISO · 4 shtete</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+
+            <div class="eyebrow reveal" data-delay="60">
+              <span class="eyebrow-line"></span>
+              <span data-i18n="heroEyebrow">ICT Ndërmarrjesh · Që prej 2002</span>
+            </div>
+
+            <h1 class="hero-h1" data-split-words data-i18n-h1="heroH1">
+              Inxhinierojmë shtyllën digjitale
+              <br class="br-md" />
+              të ndërmarrjeve
+              <br class="br-md" />
+              <span class="hl">moderne.</span>
+            </h1>
+
+            <p class="lede reveal" data-delay="520" data-i18n="heroLede">
+              ABS projekton, ndërton dhe operon infrastrukturë ICT kritike — nga qendrat e të dhënave Tier III dhe platformat e sigurisë kibernetike, deri te AI, automatizimi dhe softueri i personalizuar — për qeveritë, bankat dhe ndërmarrjet në rajon.
+            </p>
+
+            <div class="hero-actions reveal" data-delay="640">
+              <a href="#contact" class="btn btn-primary btn-magnetic">
+                <span class="btn-shimmer" aria-hidden="true"></span>
+                <span class="btn-label" data-i18n="heroCta">Fillo një projekt</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="#projects" class="btn btn-ghost-dark">
+                <span data-i18n="heroWork">Shiko punën tonë</span>
+                <svg class="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <p class="hero-trust reveal" data-delay="740">
+              <span data-i18n="heroTrust1">Pa angazhim të detyrueshëm</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span data-i18n="heroTrust2">Përgjigjet brenda 1 dite pune</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span data-i18n="heroTrust3">Konfidencialitet i plotë</span>
+            </p>
+          </div>
+
+          <!-- Hero visual: corporate ops card -->
+          <div class="hero-visual reveal" data-delay="420">
+            <div class="op-card">
+              <div class="op-card-ring" aria-hidden="true"></div>
+              <div class="op-card-top">
+                <span class="status-dot"></span>
+                <span class="op-status" data-i18n="heroCardStatus">Të gjitha Sistemet Operueshme</span>
+                <span class="op-tag" data-i18n="heroCardTag">ABS · DCIM</span>
+              </div>
+
+              <div class="op-tiles">
+                <div class="op-tile">
+                  <div class="op-tile-h">
+                    <svg viewBox="0 0 24 24" class="icon"><path d="M3 5h18v6H3zM3 13h18v6H3zM7 9h.01M7 17h.01" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                    <span data-i18n="heroCardCompute">Llogaritje</span>
+                  </div>
+                  <div class="op-tile-v" data-count="98" data-suffix="%">0</div>
+                </div>
+                <div class="op-tile">
+                  <div class="op-tile-h">
+                    <svg viewBox="0 0 24 24" class="icon"><path d="M12 3l8 4v6c0 4.5-3.5 7.5-8 8-4.5-.5-8-3.5-8-8V7l8-4z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg>
+                    <span data-i18n="heroCardSecurity">Siguri</span>
+                  </div>
+                  <div class="op-tile-v">OK</div>
+                </div>
+                <div class="op-tile">
+                  <div class="op-tile-h">
+                    <svg viewBox="0 0 24 24" class="icon"><rect x="5" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M9 9h6v6H9z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                    <span data-i18n="heroCardAIOps">AI Ops</span>
+                  </div>
+                  <div class="op-tile-v op-live"><span class="op-live-dot"></span>Live</div>
+                </div>
+              </div>
+
+              <div class="op-chart">
+                <div class="op-chart-h">
+                  <span data-i18n="heroCardLoad">Ngarkesë Kritike · 24h</span>
+                  <strong>42.8 kW</strong>
+                </div>
+                <svg viewBox="0 0 320 80" class="op-spark" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="hg" x1="0" x2="0" y1="0" y2="1">
+                      <stop offset="0%" stop-color="#0c2754" stop-opacity="0.22"/>
+                      <stop offset="100%" stop-color="#0c2754" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="hg-line" x1="0" x2="1" y1="0" y2="0">
+                      <stop offset="0%" stop-color="#2c5599"/>
+                      <stop offset="100%" stop-color="#0c2754"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="op-spark-area" d="M0,55 L20,52 L40,58 L60,46 L80,50 L100,38 L120,44 L140,30 L160,36 L180,28 L200,34 L220,22 L240,28 L260,20 L280,26 L300,18 L320,24 L320,80 L0,80 Z" fill="url(#hg)"/>
+                  <path class="op-spark-line" d="M0,55 L20,52 L40,58 L60,46 L80,50 L100,38 L120,44 L140,30 L160,36 L180,28 L200,34 L220,22 L240,28 L260,20 L280,26 L300,18 L320,24" fill="none" stroke="url(#hg-line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle class="op-spark-pulse" cx="320" cy="24" r="3" fill="#0c2754"/>
+                </svg>
+              </div>
+
+              <div class="op-rows">
+                <div class="op-row"><span data-i18n="heroCardRow1">DC Tier III · Tiranë</span><span class="op-row-v"><span class="status-dot"></span><span data-i18n="heroCardOnline">Online</span></span></div>
+                <div class="op-row"><span data-i18n="heroCardRow2">SCADA · Rrjeti Kombëtar</span><span class="op-row-v"><span class="status-dot"></span><span data-i18n="heroCardNominal">Nominal</span></span></div>
+                <div class="op-row"><span data-i18n="heroCardRow3">Cyber SOC · Perimetër</span><span class="op-row-v"><span class="status-dot"></span><span data-i18n="heroCardClean">Pastër</span></span></div>
+              </div>
+            </div>
+
+            <div class="op-uptime" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div>
+                <div class="op-uptime-l" data-i18n="heroCardUptime">Disponueshmëri</div>
+                <div class="op-uptime-v">99.99%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ================= TRUST METRICS ================= -->
+      <section id="trust" class="section-trust">
+        <div class="container">
+          <div class="metrics-grid">
+            <div class="metric reveal"><div class="m-v">23+</div><div class="m-l" data-i18n="metricYearsLabel">Vite operimi</div><div class="m-s" data-i18n="metricYearsSub">Themeluar 2002</div></div>
+            <div class="metric reveal" data-delay="40"><div class="m-v">100+</div><div class="m-l" data-i18n="metricClientsLabel">Klientë aktivë</div><div class="m-s" data-i18n="metricClientsSub">Qeveri &amp; ndërmarrje</div></div>
+            <div class="metric reveal" data-delay="80"><div class="m-v">400+</div><div class="m-l" data-i18n="metricProjectsLabel">Projekte të dorëzuara</div><div class="m-s" data-i18n="metricProjectsSub">Në të gjithë rajonin</div></div>
+            <div class="metric reveal" data-delay="120"><div class="m-v">60+</div><div class="m-l" data-i18n="metricEngineersLabel">Inxhinierë ICT</div><div class="m-s" data-i18n="metricEngineersSub">Ekipe multidisciplinare</div></div>
+            <div class="metric reveal" data-delay="160"><div class="m-v">4</div><div class="m-l" data-i18n="metricCountriesLabel">Shtete</div><div class="m-s">AL · XK · MK · DE</div></div>
+            <div class="metric reveal" data-delay="200"><div class="m-v">$15M</div><div class="m-l" data-i18n="metricRevLabel">Të ardhura mesatare vjetore</div><div class="m-s" data-i18n="metricRevSub">Mesatare 3-vjeçare</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DOMAINS ================= -->
+      <section class="section section-soft" id="domains">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow reveal"><span class="eyebrow-line"></span><span data-i18n="domainsEyebrow">Çfarë bëjmë</span></div>
+            <h2 class="reveal" data-delay="60" data-i18n="domainsH2">Gjashtë domene. Një filozofi.</h2>
+            <p class="section-lead reveal" data-delay="120" data-i18n="domainsLead">Çdo sistem që ndërtojmë projektohet që të mbahet në punë — dekada më vonë, jo vetëm pas dorëzimit.</p>
+          </div>
+
+          <div class="domains-grid">
+
+            <!-- 1. Data Center -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="18" height="5.5" rx="1.5"/>
+                    <rect x="2" y="13.5" width="18" height="5.5" rx="1.5"/>
+                    <circle cx="16.5" cy="5.75" r="1" fill="currentColor" stroke="none"/>
+                    <circle cx="16.5" cy="16.25" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsDCTitle">Qendra të Dhënash</h3>
+                <p data-i18n="domainsDCDesc">Projektim, ndërtim dhe operim — nga vizatimi i parë te dritat që s'shuhen më.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">Schneider</span>
+                  <span class="domain-tag">UPS</span>
+                  <span class="domain-tag">Rack</span>
+                  <span class="domain-tag">PDU</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 2. Cybersecurity -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 2L3 5.5v5.5c0 4.8 3.4 8.4 8 9.5 4.6-1.1 8-4.7 8-9.5V5.5L11 2Z"/>
+                    <path d="M8 11l2 2.5 4-4.5"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsCyberTitle">Siguria Kibernetike</h3>
+                <p data-i18n="domainsCyberDesc">Check Point, Fortinet, Cisco — mbrojtje me shtresa, e dizajnuar për bankat.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">Fortinet</span>
+                  <span class="domain-tag">Check Point</span>
+                  <span class="domain-tag">Cisco</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 3. Network -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="4" r="2"/>
+                    <circle cx="4" cy="17" r="2"/>
+                    <circle cx="18" cy="17" r="2"/>
+                    <line x1="11" y1="6" x2="5.5" y2="15"/>
+                    <line x1="11" y1="6" x2="16.5" y2="15"/>
+                    <line x1="6" y1="17" x2="16" y2="17"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsNetTitle">Rrjeti &amp; Infrastruktura</h3>
+                <p data-i18n="domainsNetDesc">HPE, Aruba, Cisco, Juniper — nga kabllot te resë, gjithçka në një sistem.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">HPE</span>
+                  <span class="domain-tag">Aruba</span>
+                  <span class="domain-tag">Cisco</span>
+                  <span class="domain-tag">Juniper</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 4. AI -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="6" y="6" width="10" height="10" rx="2"/>
+                    <line x1="9" y1="1" x2="9" y2="6"/><line x1="13" y1="1" x2="13" y2="6"/>
+                    <line x1="9" y1="16" x2="9" y2="21"/><line x1="13" y1="16" x2="13" y2="21"/>
+                    <line x1="1" y1="9" x2="6" y2="9"/><line x1="1" y1="13" x2="6" y2="13"/>
+                    <line x1="16" y1="9" x2="21" y2="9"/><line x1="16" y1="13" x2="21" y2="13"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsAITitle">Agjentë AI Sovranë</h3>
+                <p data-i18n="domainsAIDesc">Inteligjencë brenda mureve tuaja. Të dhënat nuk dalin kurrë jashtë.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">Private AI</span>
+                  <span class="domain-tag">Automation</span>
+                  <span class="domain-tag">Data Security</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 5. SCADA -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="13" r="7"/>
+                    <path d="M5.5 13a5.5 5.5 0 0 1 5.5-5.5"/>
+                    <line x1="11" y1="13" x2="14.5" y2="9"/>
+                    <circle cx="11" cy="13" r="1.5" fill="currentColor" stroke="none"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsSCADATitle">SCADA &amp; Automatizim</h3>
+                <p data-i18n="domainsSCADADesc">Mbikëqyrim rrjetet që ndezin Shqipërinë — që prej 2018.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">Industrial</span>
+                  <span class="domain-tag">Monitoring</span>
+                  <span class="domain-tag">Automation</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 6. Software -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 7L3 11 7 15"/>
+                    <path d="M15 7L19 11 15 15"/>
+                    <line x1="13.5" y1="5" x2="8.5" y2="17"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsSoftTitle">Zhvillim Softueri</h3>
+                <p data-i18n="domainsSoftDesc">Softuer enkas për proceset që ekipi juaj punon çdo ditë.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">Web Apps</span>
+                  <span class="domain-tag">Integrations</span>
+                  <span class="domain-tag">APIs</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <!-- 7. Physical Security -->
+            <article class="domain-card reveal">
+              <div class="domain-body">
+                <div class="domain-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 8a2 2 0 0 1 2-2h10l3-4h4v16h-4l-3-3H3a2 2 0 0 1-2-2V8Z"/>
+                    <circle cx="10" cy="12" r="2.5"/>
+                  </svg>
+                </div>
+                <h3 data-i18n="domainsPhysTitle">Siguria Fizike</h3>
+                <p data-i18n="domainsPhysDesc">Kontroll aksesi, survejim, zbulim zjarri, alarme dhe mbrojtje fizike e integruar për ambientet kritike.</p>
+                <div class="domain-tags">
+                  <span class="domain-tag">CCTV</span>
+                  <span class="domain-tag">Access Control</span>
+                  <span class="domain-tag">Fire Alarm</span>
+                </div>
+                <a class="domain-link" href="#contact"><span data-i18n="domainsExplore">Eksploro</span> <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section id="projects" class="section section-white">
+        <div class="container">
+          <div class="section-head">
+            <div class="eyebrow reveal"><span class="eyebrow-line"></span><span data-i18n="projectsEyebrow">Eksperiencë në terren</span></div>
+            <h2 class="reveal" data-delay="60" data-i18n="projectsH2">Implementime në sektorë kritikë.</h2>
+            <p class="section-lead reveal" data-delay="140" data-i18n="projectsLead">Nga bankat dhe institucionet publike te energjia, transporti dhe telekomi, ABS ka dorëzuar sisteme ku stabiliteti, siguria dhe suporti janë thelbësore.</p>
+          </div>
+          <div class="project-browser">
+            <aside class="project-sidebar" id="projectFilters" aria-label="Project filters"></aside>
+            <div class="project-grid" id="projectGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PARTNERS ================= -->
+      <section id="partners" class="section-partners section-soft">
+        <div class="container partners-head">
+          <div class="eyebrow reveal" style="justify-content:center"><span class="eyebrow-line"></span><span data-i18n="partnersEyebrow">Partnerët</span></div>
+          <h2 class="partners-title reveal" data-delay="60" data-i18n="partnersH2">Partnerët Tanë Teknologjikë</h2>
+          <p class="partners-lead reveal" data-delay="120" data-i18n="partnersLead">Bashkëpunojmë me liderët globalë të teknologjisë për të ndërtuar infrastruktura, siguri dhe zgjidhje kritike për bizneset dhe institucionet.</p>
+        </div>
+        <div class="marquee-mask">
+          <div class="marquee" id="partner-track" aria-label="ABS technology partners"></div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-layout">
+
+            <!-- Left: value prop -->
+            <div class="contact-info reveal">
+              <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="contactEyebrow">Na Kontaktoni</span></div>
+              <h2 class="contact-headline" data-i18n="contactH2">Gati të transformoni infrastrukturën tuaj ICT?</h2>
+              <p class="contact-desc" data-i18n="contactDesc">Ndajeni disa detaje rreth projektit tuaj dhe specialistët tanë të certifikuar do të përgjigjen brenda një dite pune. Konfidencialiteti supozohet si parazgjedhje.</p>
+              <ul class="contact-benefits">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="rgba(12,39,84,0.2)" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#0c2754" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="contactBenefit1">Konsultim ekspert pa kosto</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="rgba(12,39,84,0.2)" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#0c2754" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="contactBenefit2">Konfidencialitet i plotë i garantuar</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="rgba(12,39,84,0.2)" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#0c2754" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="contactBenefit3">Zgjidhje të personalizuara për nevojat e ndërmarrjes</span>
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="rgba(12,39,84,0.2)" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="#0c2754" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="contactBenefit4">Profesionistë ICT të certifikuar në projektin tuaj</span>
+                </li>
+              </ul>
+              <div class="contact-badge">
+                <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.5v4.75l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-i18n="contactBadge">Zakonisht përgjigjet brenda <strong>1 dite pune</strong></span>
+              </div>
+            </div>
+
+            <!-- Right: form card -->
+            <div class="contact-form-wrap reveal" data-delay="80">
+              <form class="contact-form" id="contact-form" novalidate>
+                <label>
+                  <span class="kicker" data-i18n="formName">Emri i plotë <em>*</em></span>
+                  <input type="text" name="name" required autocomplete="name" data-i18n-ph="formNamePh" placeholder="Emri juaj" />
+                </label>
+                <label>
+                  <span class="kicker" data-i18n="formEmail">Email pune <em>*</em></span>
+                  <input type="email" name="email" required autocomplete="email" data-i18n-ph="formEmailPh" placeholder="ju@kompania.com" />
+                </label>
+                <label class="form-block">
+                  <span class="kicker" data-i18n="formFocus">Fokusi i projektit</span>
+                  <select name="topic">
+                    <option data-i18n="formFocusDC">Qendër të Dhënash</option>
+                    <option data-i18n="formFocusCyber">Siguria Kibernetike</option>
+                    <option data-i18n="formFocusMonitor">Monitorim i Avancuar</option>
+                    <option data-i18n="formFocusAI">Softuer &amp; AI</option>
+                    <option data-i18n="formFocusOutsourcing">Outsourcing ICT</option>
+                    <option value="Others" data-i18n="formFocusOthers">Tjetër</option>
+                  </select>
+                </label>
+                <label class="form-block" id="topic-other-wrap" hidden>
+                  <span class="kicker" data-i18n="formSpecify">Ju lutem specifikoni</span>
+                  <input type="text" name="topic_other" id="topic-other" data-i18n-ph="formSpecifyPh" placeholder="Përshkruani fokusin e projektit tuaj" />
+                </label>
+                <label class="form-block">
+                  <span class="kicker" data-i18n="formMessage">Mesazh</span>
+                  <textarea rows="4" name="message" data-i18n-ph="formMessagePh" placeholder="Përshkruani shkurt mjedisin, rezultatin e synuar dhe çdo kufizim kohor."></textarea>
+                </label>
+                <div class="form-foot form-block">
+                  <p data-i18n="formConsent">Duke dërguar, pranoni të kontaktoheni nga ABS lidhur me kërkesën tuaj.</p>
+                  <button type="submit" class="btn btn-primary" id="submit-btn">
+                    <span data-i18n="formSubmit">Dërgo kërkesën</span>
+                    <svg class="icon" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+                <div class="form-success form-block" id="form-success" hidden>
+                  <svg viewBox="0 0 24 24" class="icon"><path d="M5 13l4 4 10-10" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span data-i18n="formSuccess">Faleminderit — kemi marrë kërkesën tuaj dhe do të kontaktojmë së shpejti.</span>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Col 1: Brand -->
+          <div class="footer-brand">
+            <a href="#top" class="logo logo-light" aria-label="ABS">
+              <img src="abslogo.png" width="52" height="52" alt="" aria-hidden="true" class="logo-img-footer" />
+              <span class="logo-text">
+                <span class="logo-mark">ABS</span>
+                <span class="logo-sub">Advanced Business Solutions</span>
+              </span>
+            </a>
+            <p data-i18n="footerDesc">Integrator sistemesh që dorëzon qendra të dhënash, siguri kibernetike, softuer dhe infrastrukturë ICT për ndërmarrje dhe qeveri në të gjithë rajonin.</p>
+          </div>
+
+          <!-- Col 2: Solutions -->
+          <div class="footer-col">
+            <p class="footer-col-head" data-i18n="footerSolutions">Zgjidhje</p>
+            <ul>
+              <li><a href="#domains" data-i18n="footerSolDC">Qendër të Dhënash</a></li>
+              <li><a href="#domains" data-i18n="footerSolCyber">Siguria Kibernetike</a></li>
+              <li><a href="#domains" data-i18n="footerSolNet">Rrjet &amp; Infrastrukturë</a></li>
+              <li><a href="#domains" data-i18n="footerSolAI">Agjentë AI</a></li>
+              <li><a href="#domains" data-i18n="footerSolSCADA">SCADA &amp; Automatizim</a></li>
+              <li><a href="#domains" data-i18n="footerSolSoft">Zhvillim Softueri</a></li>
+              <li><a href="#domains" data-i18n="footerSolPhys">Siguria Fizike</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Industries -->
+          <div class="footer-col">
+            <p class="footer-col-head" data-i18n="footerIndustries">Industritë</p>
+            <ul>
+              <li><a href="#projects" data-i18n="footerIndBanking">Bankë &amp; Financa</a></li>
+              <li><a href="#projects" data-i18n="footerIndGov">Qeveri</a></li>
+              <li><a href="#projects" data-i18n="footerIndPublic">Siguri Publike</a></li>
+              <li><a href="#projects" data-i18n="footerIndUtil">Utilitete &amp; Energji</a></li>
+              <li><a href="#projects" data-i18n="footerIndTransport">Transport</a></li>
+              <li><a href="#projects" data-i18n="footerIndHosp">Hotele</a></li>
+              <li><a href="#projects" data-i18n="footerIndTelecom">Telekom</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Contact -->
+          <div class="footer-col">
+            <p class="footer-col-head" data-i18n="footerContact">Kontakt</p>
+            <ul class="footer-contact">
+              <li><a href="mailto:abs@abs.al">abs@abs.al</a></li>
+              <li><a href="tel:+355692080648">+355 69 208 0648</a></li>
+              <li>Eurocol Building, 8th Floor<br>Tirana, Albania</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="year">2026</span> Advanced Business Solutions. <span data-i18n="footerRights">Të gjitha të drejtat e rezervuara.</span></p>
+          <div class="footer-certs">
+            <span class="footer-certs-label" data-i18n="footerCertified">Certifikuar</span>
+            <span>ISO 9001</span><span>ISO 14001</span><span>ISO/IEC 27001</span><span>ISO/IEC 20000-1</span><span>ISO 50001</span><span>OHSAS 18001</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Kthehu në krye">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
